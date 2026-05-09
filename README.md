@@ -1,6 +1,6 @@
 # mixi2-cli-post
 
-[mixi2-js](https://github.com/otoneko1102/mixi2-js) を使用。CLIからポストするツールです。
+[mixi2-js](https://github.com/otnc/mixi2-js) を使用。CLIからポストするツールです。
 
 ## Command
 
